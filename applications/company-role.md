@@ -2,7 +2,7 @@
 \cvname{Rafael Barbedo}
 \cvheadline{Hydrologist \textbar{} Geospatial Data Scientist \textbar{} Research Software Engineer}
 \cvcontact{\href{https://sigflw.github.io/rbcv/}{Portfolio}\enspace{}|\enspace{}\href{https://github.com/sigflw}{GitHub}\enspace{}|\enspace{}\href{https://www.linkedin.com/in/rafael-barbedo/}{LinkedIn}}
-\cvcontact{barbedo.rf@gmail.com\enspace{}|\enspace{}Porto Alegre, Brazil}
+\cvcontact{barbedo.rf@gmail.com\enspace{}|\enspace{}Madrid, ES}
 \vspace{-0.65em}
 
 ## Profile

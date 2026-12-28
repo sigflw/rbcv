@@ -78,9 +78,7 @@ class CvDocument
   end
 
   def city_country
-    badge = data.dig("hero", "locationBadge") || {}
-    city = strip_emoji(badge["location"]).sub(/,\s*[A-Z]{2}\z/, "")
-    [city, labels[:country]].reject { |item| blank?(item) }.join(", ")
+    strip_emoji(data.dig("hero", "locationBadge", "location"))
   end
 
   def contact_links

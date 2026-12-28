@@ -1,15 +1,32 @@
 title: Software
 items:
-- title: Flood QC
-  content: Tools for quality control and validation of flood-related environmental data.
-  url: https://github.com/sigflw/flood-qc
+- title: MGB Core
+  content: Large-scale Fortran hydrology and hydrodynamics with CMake builds and regression checks.
+  url: https://github.com/hge-iph/mgb-core
+  resume: true
+  project: brazil-national-water-model
+  dateCreated: '2026-04-06'
+- title: MGB Ops
+  content: Rust workflows for hydrometeorological quality control, forcing preparation, isolated MGB runs, and results analysis.
+  url: https://github.com/sigflw/mgb-ops
   resume: true
   project: rs-flood-monitor-forecast
   dateCreated: '2026-02-02'
+- title: CHUA
+  content: Rust library and CLI for provider data acquisition, with NetCDF-4 storage, SQLite indexing, and a dashboard for station and gridded observations.
+  url: https://github.com/sigflw/chua
+  resume: true
+  project: rs-flood-monitor-forecast
+  dateCreated: '2026-12-01'
+- title: Regional LSTM Flood Forecasting
+  content: Regional streamflow forecasting experiments under perfect rainfall with annual held-out folds and hydrological baseline comparisons.
+  url: https://github.com/sigflw/lstm-forecast
+  resume: true
+  project: rs-flood-monitor-forecast
+  dateCreated: '2026-12-03'
 - title: MGB Vechy
   content: Utilities and workflows supporting MGB hydrological modeling applications.
   url: https://github.com/sigflw/mgb-vechy
-  resume: true
   project: brazil-national-water-model
   dateCreated: '2026-06-24'
 - title: High Resolution DTM & DSM Processing Workflows
@@ -36,14 +53,12 @@ items:
   content: ETL framework for consolidating geospatial hydrological data within ANA's water availability data system,
     with traceable processing over national hydrographic network versions.
   url: https://github.com/sigflw/db-disphid
-  resume: true
   project: brazil-water-availability-database
   dateCreated: '2025-07-25'
 - title: Rating Curve Explorer
   content: Toolset for organizing, visualizing, and doing initial analysis on streamflow data related to rating-curve
     derivation.
   url: https://github.com/sigflw/rating-curve-explorer
-  resume: true
   project: rs-flood-monitor-forecast
   dateCreated: '2025-08-13'
 - title: Attention UNet for Shrub Segmentation
@@ -59,6 +74,5 @@ items:
 - title: Topographic Position-based Stream definition (TPS)
   content: Algorithm for drainage extraction on digital elevation models based on topographic position.
   url: https://github.com/sigflw/TPS
-  resume: true
   project: cerrado-riparian-drainage-mapping
   dateCreated: '2021-05-24'
