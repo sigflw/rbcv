@@ -57,7 +57,7 @@ footer:
   recentPosts:
     enable: false
   socialNetworks:
-    github: https://github.com/gisflw
+    github: https://github.com/sigflw
     linkedin: https://www.linkedin.com/in/rafael-barbedo/
 listPages:
   disableFeaturedImage: false

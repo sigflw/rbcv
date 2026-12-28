@@ -1,7 +1,7 @@
 <!-- Editorial reference only. The default resume is generated from the section files under data/ by make resume. -->
 \cvname{Rafael Barbedo}
 \cvheadline{Hydrologist \textbar{} Geospatial Data Scientist \textbar{} Research Software Engineer}
-\cvcontact{\href{https://gisflw.github.io/rbcv/}{Portfolio}\enspace{}|\enspace{}\href{https://github.com/gisflw}{GitHub}\enspace{}|\enspace{}\href{https://www.linkedin.com/in/rafael-barbedo/}{LinkedIn}}
+\cvcontact{\href{https://sigflw.github.io/rbcv/}{Portfolio}\enspace{}|\enspace{}\href{https://github.com/sigflw}{GitHub}\enspace{}|\enspace{}\href{https://www.linkedin.com/in/rafael-barbedo/}{LinkedIn}}
 \cvcontact{barbedo.rf@gmail.com\enspace{}|\enspace{}Porto Alegre, Brazil}
 \vspace{-0.65em}
 
@@ -52,11 +52,11 @@ Hydrologist and research software engineer working at the intersection of enviro
 
 ## Selected software and data products
 
-**[Flood QC](https://github.com/gisflw/flood-qc)** — Quality-control and validation tools for flood-related environmental data.  
-**[MGB Vechy](https://github.com/gisflw/mgb-vechy)** — Utilities and reproducible workflows supporting MGB applications.  
-**[Brazilian Hydrological Availability Data System](https://github.com/gisflw/db-disphid)** — PostGIS-based ETL framework for national hydrological data.  
-**[Rating Curve Explorer](https://github.com/gisflw/rating-curve-explorer)** — Tools for organizing, visualizing, and assessing streamflow observations.  
-**[TPS](https://github.com/gisflw/TPS)** — Open algorithm for terrain-based stream-network extraction.
+**[Flood QC](https://github.com/sigflw/flood-qc)** — Quality-control and validation tools for flood-related environmental data.\
+**[MGB Vechy](https://github.com/sigflw/mgb-vechy)** — Utilities and reproducible workflows supporting MGB applications.\
+**[Brazilian Hydrological Availability Data System](https://github.com/sigflw/db-disphid)** — PostGIS-based ETL framework for national hydrological data.\
+**[Rating Curve Explorer](https://github.com/sigflw/rating-curve-explorer)** — Tools for organizing, visualizing, and assessing streamflow observations.\
+**[TPS](https://github.com/sigflw/TPS)** — Open algorithm for terrain-based stream-network extraction.
 
 ## Selected publications
 

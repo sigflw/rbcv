@@ -1,5 +1,5 @@
-baseURL: "https://gisflw.github.io/rbcv/"
-languageCode: "en-us"
+baseURL: "https://sigflw.github.io/rbcv/"
+locale: "en-us"
 title: "Rafael Barbedo"
 theme: "hugo-profile"
 
